@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Single Page Website</title>
+    <title>My Colorful Website</title>
     <style>
         * {
             margin: 0;
@@ -16,9 +16,11 @@
         }
 
         body {
-            font-family: Arial, sans-serif;
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background: #f0f2f5;
         }
 
+        /* Navbar */
         .navbar {
             position: fixed;
             top: 0;
@@ -26,118 +28,212 @@
             display: flex;
             justify-content: space-between;
             align-items: center;
-            padding: 20px 50px;
-            background: #333;
+            padding: 18px 50px;
+            background: linear-gradient(90deg, #6a11cb, #2575fc);
             color: white;
             z-index: 100;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
         }
 
         .logo {
-            font-size: 24px;
+            font-size: 26px;
             font-weight: bold;
+            letter-spacing: 1px;
         }
 
         .nav-links {
             display: flex;
             list-style: none;
-        }
-
-        .nav-links li {
-            margin-left: 20px;
+            gap: 25px;
         }
 
         .nav-links a {
             color: white;
             text-decoration: none;
+            font-weight: 600;
+            padding: 8px 16px;
+            border-radius: 20px;
+            transition: 0.3s;
         }
 
         .nav-links a:hover {
-            color: yellow;
+            background: rgba(255,255,255,0.25);
+            transform: scale(1.05);
         }
 
+        /* Sections */
         section {
-            height: 100vh;
+            min-height: 100vh;
             display: flex;
             flex-direction: column;
             justify-content: center;
             align-items: center;
             text-align: center;
-            padding-top: 80px;
+            padding: 100px 20px 60px;
         }
 
         .hero-section {
-            background: #4A90E2;
+            background: linear-gradient(135deg, #ff9a9e, #fad0c4, #fad0c4);
+            color: #333;
+        }
+
+        .hero-section h1 {
+            font-size: 3.2rem;
+            margin-bottom: 15px;
+            background: linear-gradient(90deg, #6a11cb, #2575fc);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .hero-section p {
+            font-size: 1.3rem;
+            margin-bottom: 30px;
+            max-width: 600px;
+        }
+
+        .about-section {
+            background: linear-gradient(135deg, #a18cd1, #fbc2eb);
             color: white;
-            transition: background 0.5s;
         }
 
-        .content-section {
-            background: white;
+        .services-section {
+            background: linear-gradient(135deg, #84fab0, #8fd3f4);
+            color: #222;
         }
 
-        .grey-bg {
-            background: #f4f4f4;
+        h2 {
+            font-size: 2.5rem;
+            margin-bottom: 20px;
         }
 
-        button {
-            margin-top: 20px;
-            padding: 12px 25px;
+        p {
+            font-size: 1.2rem;
+            max-width: 700px;
+            line-height: 1.6;
+        }
+
+        /* Buttons */
+        .btn {
+            margin-top: 25px;
+            padding: 14px 32px;
             border: none;
-            background: #222;
+            background: linear-gradient(90deg, #6a11cb, #2575fc);
             color: white;
+            font-size: 17px;
+            font-weight: 600;
+            border-radius: 50px;
             cursor: pointer;
-            border-radius: 5px;
-            font-size: 16px;
+            transition: 0.3s;
+            box-shadow: 0 5px 15px rgba(106, 17, 203, 0.4);
+            text-decoration: none;
+            display: inline-block;
         }
 
-        button:hover {
-            background: #555;
+        .btn:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 8px 25px rgba(106, 17, 203, 0.5);
+        }
+
+        .btn-secondary {
+            background: linear-gradient(90deg, #ff416c, #ff4b2b);
+            box-shadow: 0 5px 15px rgba(255, 65, 108, 0.4);
+        }
+
+        .btn-secondary:hover {
+            box-shadow: 0 8px 25px rgba(255, 65, 108, 0.5);
+        }
+
+        /* Cards */
+        .card-container {
+            display: flex;
+            gap: 25px;
+            flex-wrap: wrap;
+            justify-content: center;
+            margin-top: 40px;
+        }
+
+        .card {
+            background: white;
+            padding: 30px;
+            border-radius: 20px;
+            width: 260px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            transition: 0.3s;
+            color: #333;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+        }
+
+        .card h3 {
+            margin-bottom: 12px;
+            color: #6a11cb;
         }
     </style>
 </head>
 <body>
 
+<!-- Navbar -->
 <nav class="navbar">
     <div class="logo">MyBrand</div>
     <ul class="nav-links">
         <li><a href="#home">Home</a></li>
         <li><a href="#about">About</a></li>
         <li><a href="#services">Services</a></li>
+        <li><a href="https://www.google.com" target="_blank">Google</a></li>
+        <li><a href="https://www.youtube.com" target="_blank">YouTube</a></li>
     </ul>
 </nav>
 
+<!-- Home Section -->
 <section id="home" class="hero-section">
-    <h1>Welcome to My Website</h1>
-    <p>A beautiful single-page website built with HTML, CSS and JavaScript.</p>
-    <button id="btn">Click Me</button>
+    <h1>Welcome to My Colorful Website</h1>
+    <p>A modern, beautiful single-page website with colorful design and working links.</p>
+    <a href="#about" class="btn">Explore More</a>
+    <a href="https://github.com" target="_blank" class="btn btn-secondary" style="margin-left:15px;">Visit GitHub</a>
 </section>
 
-<section id="about" class="content-section">
+<!-- About Section -->
+<section id="about" class="about-section">
     <h2>About Us</h2>
-    <p>We craft simple, elegant web experiences.</p>
+    <p>We create beautiful, colorful, and interactive websites that make people smile. Our designs are modern, responsive, and full of life.</p>
+    <a href="https://www.wikipedia.org" target="_blank" class="btn">Learn More on Wikipedia</a>
 </section>
 
-<section id="services" class="content-section grey-bg">
+<!-- Services Section -->
+<section id="services" class="services-section">
     <h2>Our Services</h2>
-    <p>Web Design • Front-end Development • UI/UX</p>
+    <p>We offer high-quality digital services to grow your brand.</p>
+
+    <div class="card-container">
+        <div class="card">
+            <h3>Web Design</h3>
+            <p>Beautiful and modern website designs.</p>
+            <a href="https://www.behance.net" target="_blank" class="btn" style="margin-top:15px; font-size:14px; padding:10px 20px;">View Designs</a>
+        </div>
+        <div class="card">
+            <h3>Development</h3>
+            <p>Clean and fast front-end development.</p>
+            <a href="https://developer.mozilla.org" target="_blank" class="btn" style="margin-top:15px; font-size:14px; padding:10px 20px;">Learn Code</a>
+        </div>
+        <div class="card">
+            <h3>UI / UX</h3>
+            <p>User-friendly and attractive interfaces.</p>
+            <a href="https://www.figma.com" target="_blank" class="btn" style="margin-top:15px; font-size:14px; padding:10px 20px;">Open Figma</a>
+        </div>
+    </div>
 </section>
 
 <script>
-    document.addEventListener("DOMContentLoaded", function () {
-        console.log("Website Loaded Successfully!");
-
-        document.getElementById("btn").addEventListener("click", function () {
-            alert("Welcome to My Website!");
+    // Smooth button effect
+    document.querySelectorAll('.btn').forEach(btn => {
+        btn.addEventListener('click', function() {
+            this.style.transform = 'scale(0.95)';
+            setTimeout(() => {
+                this.style.transform = '';
+            }, 150);
         });
-
-        const hero = document.querySelector(".hero-section");
-        const colours = ["#4A90E2", "#27AE60", "#8E44AD", "#E67E22", "#E74C3C"];
-        let index = 0;
-
-        setInterval(function () {
-            index = (index + 1) % colours.length;
-            hero.style.backgroundColor = colours[index];
-        }, 3000);
     });
 </script>
 
