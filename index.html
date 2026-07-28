@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Single Page Website</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+        }
+
+        .navbar {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 50px;
+            background: #333;
+            color: white;
+            z-index: 100;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+        }
+
+        .nav-links li {
+            margin-left: 20px;
+        }
+
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+        }
+
+        .nav-links a:hover {
+            color: yellow;
+        }
+
+        section {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding-top: 80px;
+        }
+
+        .hero-section {
+            background: #4A90E2;
+            color: white;
+            transition: background 0.5s;
+        }
+
+        .content-section {
+            background: white;
+        }
+
+        .grey-bg {
+            background: #f4f4f4;
+        }
+
+        button {
+            margin-top: 20px;
+            padding: 12px 25px;
+            border: none;
+            background: #222;
+            color: white;
+            cursor: pointer;
+            border-radius: 5px;
+            font-size: 16px;
+        }
+
+        button:hover {
+            background: #555;
+        }
+    </style>
+</head>
+<body>
+
+<nav class="navbar">
+    <div class="logo">MyBrand</div>
+    <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+    </ul>
+</nav>
+
+<section id="home" class="hero-section">
+    <h1>Welcome to My Website</h1>
+    <p>A beautiful single-page website built with HTML, CSS and JavaScript.</p>
+    <button id="btn">Click Me</button>
+</section>
+
+<section id="about" class="content-section">
+    <h2>About Us</h2>
+    <p>We craft simple, elegant web experiences.</p>
+</section>
+
+<section id="services" class="content-section grey-bg">
+    <h2>Our Services</h2>
+    <p>Web Design • Front-end Development • UI/UX</p>
+</section>
+
+<script>
+    document.addEventListener("DOMContentLoaded", function () {
+        console.log("Website Loaded Successfully!");
+
+        document.getElementById("btn").addEventListener("click", function () {
+            alert("Welcome to My Website!");
+        });
+
+        const hero = document.querySelector(".hero-section");
+        const colours = ["#4A90E2", "#27AE60", "#8E44AD", "#E67E22", "#E74C3C"];
+        let index = 0;
+
+        setInterval(function () {
+            index = (index + 1) % colours.length;
+            hero.style.backgroundColor = colours[index];
+        }, 3000);
+    });
+</script>
+
+</body>
+</html>
